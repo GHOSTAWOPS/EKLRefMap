@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EKL Reference (Local)</title>
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="title">EKL / KWA HTML 文档</div>
+        <div class="subtitle">本目录静态在线文档入口（搜索 + 分类 + 预览）</div>
+      </div>
+      <div class="search">
+        <input
+          id="q"
+          type="search"
+          placeholder="搜索标题 / 文件名 / 模块（例如：eklkwa、Math、错误）"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <div id="meta" class="meta"></div>
+      </div>
+      <div class="actions">
+        <a id="openNewTab" class="btn" href="#" target="_blank" rel="noopener"
+          >新标签打开</a
+        >
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div id="hint" class="hint">
+          如果页面列表加载失败，请用 `python3 -m http.server` 方式启动后访问。
+        </div>
+        <div id="nav"></div>
+      </aside>
+
+      <section class="content">
+        <iframe
+          id="viewer"
+          title="Document Viewer"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+        ></iframe>
+      </section>
+    </main>
+
+    <script src="assets/site.js"></script>
+  </body>
+</html>
+
